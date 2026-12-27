@@ -22,11 +22,38 @@ Create a GitHub repository and record baseline results.
 - GitHub
 
 ## Progress
-Week 1 activities are in progress.
+## Week 1 – Baseline Progress
 
-## Baseline Results
-To be updated after completing the baseline assessment.
+### Environment Setup
+- Python 3.11.9 – Verified
+- pip 24.0 – Verified
+- Jupyter Notebook – Verified
+- GitHub repository – Created
+
+### Programming Practice
+| Topic | Status |
+|---|---|
+| Even or Odd | Completed |
+| Largest of Three Numbers | Completed |
+| Positive, Negative or Zero | Completed |
+| Leap Year | Completed |
+| Vowel or Consonant | Completed |
+
+### Learning Outcomes
+- Variables and data types
+- Input and output
+- Arithmetic and comparison operators
+- Conditional statements
+- Basic programming logic
+
+### Baseline Assessment
+- Programming exercises practised: 5
+
+### Evidence
+- `Microsoft imagine cup.ipynb`
+- Python program outputs
+- GitHub repository
 
 ## Evidence
-Screenshots and programming practice files will be added here.
+Screenshots and programming practice files.
 
